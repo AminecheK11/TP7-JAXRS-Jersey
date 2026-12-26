@@ -196,12 +196,6 @@ Le serveur accepte le DELETE avec une préférence pour XML et répond 204. Le G
 
 Un objet JSON incomplet provoque une réponse 400. Une représentation de sortie indisponible entraîne le statut 406, tandis que le corps texte du POST reçoit le statut 415.
 
-**Capture 17 — Compilation et tests Maven**
-
-![Compilation et tests Maven](captures/17-tests.png)
-
-Le journal de `mvn clean verify` indique cinq tests exécutés sans échec, erreur ni test ignoré. Maven a produit le JAR exécutable et terminé avec BUILD SUCCESS.
-
 
 Les [tests d’intégration](src/test/java/ma/emsi/banque/MsBanqueApplicationTests.java) démarrent Tomcat sur un port aléatoire avec la base distincte `banque_test`. Un test paramétré couvre le cycle de vie dans les deux formats, y compris PUT et DELETE sur un identifiant absent. Trois autres tests vérifient les entrées incorrectes.
 
